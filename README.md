@@ -17,7 +17,7 @@ Written entirely in Rust · UI in Slint · Native plugins in Rust
 
 <br>
 
-[Download](https://t.me/LazygramClient) · [Chat](https://t.me/LazygramChat) · [Report an issue](https://github.com/corerudo/Lazygram/issues)
+[Download](https://t.me/LazygramClient) · [Chat](https://t.me/LazygramChat) · [Report an issue](https://github.com/lazy-route/lazygram/issues)
 
 </div>
 
