@@ -17,7 +17,8 @@
 
 <br>
 
-[Скачать](https://t.me/LazygramClient) · [Чат](https://t.me/LazygramChat) · [Сообщить о проблеме](https://github.com/corerudo/Lazygram/issues)
+[Скачать](https://t.me/LazygramClient) · [Чат](https://t.me/LazygramChat) · [Сообщить о проблеме](https://github.com/lazy-route/lazygram/issues)
+
 
 </div>
 
